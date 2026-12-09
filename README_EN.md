@@ -46,6 +46,17 @@ Control Center | iOS-style layout, top-left edit button / top-right power button
 Soft Glass Tuning | Adjust glass blur parameters for notification & control panels
 Other Tweaks | Customize / hide green dot indicator and navigation bar indicator
 
+## Interface preview
+
+| **TimeFormat** | **NotificationCenter** | **NetworkSpeed** | 
+| :---: | :---: | :---: |
+| <img src="docs/assets/screenshot_TimeFormat.jpg" width="200" alt="TimeFormat" /> | <img src="docs/assets/screenshot_NotificationCenter.jpg" width="200" alt="NotificationCenter" /> | <img src="docs/assets/screenshot_NetworkSpeed.jpg" width="200" alt="NetworkSpeed" /> 
+| **ControlCenter** | **StatusBar** | **CombinationIcon** | 
+| <img src="docs/assets/screenshot_ControlCenter.jpg" width="200" alt="ControlCenter" /> | <img src="docs/assets/screenshot_StatusBar.jpg" width="200" alt="StatusBar" /> | <img src="docs/assets/screenshot_CombinationIcon.jpg" width="200" alt="CombinationIcon" /> 
+| **NotificationIcon** | **LockScreenComponent** |
+| <img src="docs/assets/screenshot_NotificationIcon.jpg" width="200" alt="NotificationIcon" /> | <img src="docs/assets/screenshot_LockScreenComponent.jpg" width="200" alt="LockScreenComponent" />  |
+
+
 ## License
 This project is for learning and communication purposes only.
 
