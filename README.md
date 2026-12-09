@@ -14,7 +14,8 @@
   <a href="https://qm.qq.com/q/44YQQHzax">QQ 2群</a>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/release-v4.5.7-blue">
+  <img src="https://img.shields.io/badge/Downloads-2000+-blue">
+  <img src="https://img.shields.io/badge/HyperOS-4-orange">
   <img src="https://img.shields.io/badge/Platform-Android-green">
   <img src="https://img.shields.io/badge/License-AGPL--3.0-lightgrey">
 </p>
