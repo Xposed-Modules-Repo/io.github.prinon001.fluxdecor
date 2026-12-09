@@ -48,11 +48,11 @@ LSPosed作用域：`com.android.systemui`系统界面<br>下方展示部分功�
 
 ## 界面预览
 
-| 时间格式 | 通知中心 |
+| **时间格式** | **通知中心** | **网速上下行** | 
 | :---: | :---: |
-| <img src="docs/assets/screenshot_TimeFormat.jpg" width="200" alt="时间格式" /> | <img src="docs/assets/screenshot_NotificationCenter.jpg" width="200" alt="通知中心" /> |
-| **控制中心** | **状态栏图案** |
-| <img src="docs/assets/screenshot_ControlCenter.jpg" width="200" alt="控制中心" /> | <img src="docs/assets/screenshot_StatusBar.jpg" width="200" alt="状态栏图案" /> |
+| <img src="docs/assets/screenshot_TimeFormat.jpg" width="200" alt="时间格式" /> | <img src="docs/assets/screenshot_NotificationCenter.jpg" width="200" alt="通知中心" /> | <img src="docs/assets/screenshot_NetworkSpeed.jpg" width="200" alt="网速上下行" /> 
+| **控制中心** | **状态栏图案** | **组合图标** | 
+| <img src="docs/assets/screenshot_ControlCenter.jpg" width="200" alt="控制中心" /> | <img src="docs/assets/screenshot_StatusBar.jpg" width="200" alt="状态栏图案" /> | <img src="docs/assets/screenshot_CombinationIcon.jpg" width="200" alt="组合图标" /> 
 | **双排通知图标** | **锁屏组件** |
 | <img src="docs/assets/screenshot_NotificationIcon.jpg" width="200" alt="双排通知图标" /> | <img src="docs/assets/screenshot_LockScreenComponent.jpg" width="200" alt="锁屏组件" />  |
 
