@@ -46,6 +46,16 @@ LSPosed作用域：`com.android.systemui`系统界面<br>下方展示部分功�
 柔光玻璃调整|支持调节通知/控制中心等玻璃参数
 其他调整|右上角小绿点,小白条颜色自定义/隐藏等
 
+## 界面预览
+
+|                                                  时间格式                                                  |                                        通知中心                                        |
+| :--------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------: |
+| <img src="docs/assets/screenshot_TimeFormat.jpg" width="320" alt="时间格式" /> | <img src="docs/assets/screenshot_NotificationCenter.jpg" width="320" alt="通知中心" /> |
+|                                                **控制中心**                                                |                                      **状态栏图案**                                      |
+|         <img src="docs/assets/screenshot_ControlCenter.jpg" width="320" alt="控制中心" />          | <img src="docs/assets/screenshot_StatusBar.jpg" width="320" alt="状态栏图案" /> |
+|                                                **双排通知图标**                                                |                                      **锁屏组件**                                      |
+|      <img src="docs/assets/screenshot_NotificationIcon.jpg" width="320" alt="双排通知图标" />       | <img src="docs/assets/screenshot_LockScreenComponent.jpg" width="320" alt="锁屏组件" />  |
+
 ## 许可证
 本项目仅供学习交流使用
 
